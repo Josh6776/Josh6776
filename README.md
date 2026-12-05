@@ -24,7 +24,7 @@ A daily word-association puzzle game for iOS featuring competitive Rush challeng
 [Download on the App Store](https://apps.apple.com/us/app/groupings-4-word-puzzle/id6804228009)  
 *Skills: Swift, SwiftUI, Firebase, Game Design*  
 
-### 📱 [GradePilot – Student Productivity App](https://github.com/Josh6776/uniZen)
+### 📱 [GradePilot – Student Productivity App](https://sites.google.com/view/gradepilot/home)
 A SwiftUI iOS app designed to help students track grades, deadlines, and coursework.  
 [Download on the App Store](https://apps.apple.com/us/app/gradepilot-grade-calculator/id6758963810)  
 *Skills: SwiftUI, Mobile App Dev, Firebase, UX Design*  
