@@ -15,19 +15,19 @@ I build practical software and security tools—from published iOS apps to netwo
 ## 📂 Featured Projects
 
 ### 🌐 [Brink – Focus Browser](https://brinkbrowser.app)
-A distraction-free iOS and iPadOS browser built for deep research and focused reading.
-https://apps.apple.com/us/app/brink-focus-browser/id6777463824
+A distraction-free iOS and iPadOS browser built for deep research and focused reading.  
+[Download on the App Store](https://apps.apple.com/us/app/brink-focus-browser/id6777463824)  
 *Skills: Swift, SwiftUI, iOS/iPadOS, UI/UX*  
 
 ### 🧩 [Groupings – 4 Word Puzzle](https://groupingspuzzle.app)
-A daily word-association puzzle game for iOS featuring competitive Rush challenges and global leaderboards.
-https://apps.apple.com/us/app/groupings-4-word-puzzle/id6804228009
+A daily word-association puzzle game for iOS featuring competitive Rush challenges and global leaderboards.  
+[Download on the App Store](https://apps.apple.com/us/app/groupings-4-word-puzzle/id6804228009)  
 *Skills: Swift, SwiftUI, Firebase, Game Design*  
 
 ### 📱 [GradePilot – Student Productivity App](https://github.com/Josh6776/uniZen)
-A SwiftUI iOS app designed to help students track grades, deadlines, and coursework.
-https://apps.apple.com/us/app/gradepilot-grade-calculator/id6758963810
-*Skills: SwiftUI, Mobile App Dev, Firebase, UX Design* 
+A SwiftUI iOS app designed to help students track grades, deadlines, and coursework.  
+[Download on the App Store](https://apps.apple.com/us/app/gradepilot-grade-calculator/id6758963810)  
+*Skills: SwiftUI, Mobile App Dev, Firebase, UX Design*  
 
 ### 🔒 [Lightweight IDS for IoT Devices](https://github.com/Josh6776/IoT-IDS)
 A lightweight intrusion detection system built for IoT networks using Python and Raspberry Pi.  
